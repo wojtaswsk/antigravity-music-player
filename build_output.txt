@@ -1,0 +1,238 @@
+Initialized native services in: /home/w/.gradle/native
+Initialized jansi services in: /home/w/.gradle/native
+Received JVM installation metadata from '/usr/lib/jvm/java-17-openjdk-amd64': {JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64, JAVA_VERSION=17.0.14, JAVA_VENDOR=Debian, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=17.0.14+7-Debian-1deb12u1, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=17.0.14+7-Debian-1deb12u1, VM_VENDOR=Debian, OS_ARCH=amd64}
+The client will now receive all logging from the daemon (pid: 1478034). The daemon log file: /home/w/.gradle/daemon/8.5/daemon-1478034.out.log
+Starting 2nd build in daemon [uptime: 27.683 secs, performance: 99%, GC rate: 0.00/s, heap usage: 0% of 512 MiB, non-heap usage: 24% of 384 MiB]
+Using 4 worker leases.
+Now considering [/home/w/.gemini/antigravity/scratch/android-music-player] as hierarchies to watch
+Watching the file system is configured to be enabled if available
+File system watching is active
+Starting Build
+Settings evaluated using settings file '/home/w/.gemini/antigravity/scratch/android-music-player/settings.gradle'.
+Projects loaded. Root project using build file '/home/w/.gemini/antigravity/scratch/android-music-player/build.gradle'.
+Included projects: [root project 'AndroidMusicPlayer', project ':app']
+
+> Configure project :
+Evaluating root project 'AndroidMusicPlayer' using build file '/home/w/.gemini/antigravity/scratch/android-music-player/build.gradle'.
+
+> Configure project :app
+Evaluating project ':app' using build file '/home/w/.gemini/antigravity/scratch/android-music-player/app/build.gradle'.
+Using default execution profile
+All projects evaluated.
+Task name matched 'assembleDebug'
+Selected primary task 'assembleDebug' from project :
+Tasks to be executed: [task ':app:preBuild', task ':app:preDebugBuild', task ':app:mergeDebugNativeDebugMetadata', task ':app:javaPreCompileDebug', task ':app:checkDebugAarMetadata', task ':app:generateDebugResValues', task ':app:mapDebugSourceSetPaths', task ':app:generateDebugResources', task ':app:mergeDebugResources', task ':app:packageDebugResources', task ':app:parseDebugLocalResources', task ':app:createDebugCompatibleScreenManifests', task ':app:extractDeepLinksDebug', task ':app:processDebugMainManifest', task ':app:processDebugManifest', task ':app:processDebugManifestForPackage', task ':app:processDebugResources', task ':app:compileDebugJavaWithJavac', task ':app:mergeDebugShaders', task ':app:compileDebugShaders', task ':app:generateDebugAssets', task ':app:mergeDebugAssets', task ':app:compressDebugAssets', task ':app:processDebugJavaRes', task ':app:mergeDebugJavaResource', task ':app:checkDebugDuplicateClasses', task ':app:desugarDebugFileDependencies', task ':app:mergeExtDexDebug', task ':app:mergeLibDexDebug', task ':app:dexBuilderDebug', task ':app:mergeProjectDexDebug', task ':app:mergeDebugJniLibFolders', task ':app:mergeDebugNativeLibs', task ':app:stripDebugDebugSymbols', task ':app:validateSigningDebug', task ':app:writeDebugAppMetadata', task ':app:writeDebugSigningConfigVersions', task ':app:packageDebug', task ':app:createDebugApkListingFileRedirect', task ':app:assembleDebug']
+Tasks that were excluded: []
+Resolve mutations for :app:preBuild (Thread[Execution worker,5,main]) started.
+:app:preBuild (Thread[Execution worker,5,main]) started.
+
+> Task :app:preBuild UP-TO-DATE
+Skipping task ':app:preBuild' as it has no actions.
+Resolve mutations for :app:preDebugBuild (Thread[included builds,5,main]) started.
+:app:preDebugBuild (Thread[included builds,5,main]) started.
+
+> Task :app:preDebugBuild UP-TO-DATE
+Skipping task ':app:preDebugBuild' as it has no actions.
+Resolve mutations for :app:mergeDebugNativeDebugMetadata (Thread[included builds,5,main]) started.
+:app:mergeDebugNativeDebugMetadata (Thread[included builds,5,main]) started.
+
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+Skipping task ':app:mergeDebugNativeDebugMetadata' as it has no source files and no previous output files.
+Resolve mutations for :app:javaPreCompileDebug (Thread[included builds,5,main]) started.
+:app:javaPreCompileDebug (Thread[included builds,5,main]) started.
+
+> Task :app:javaPreCompileDebug UP-TO-DATE
+Caching disabled for task ':app:javaPreCompileDebug' because:
+  Build cache is disabled
+Skipping task ':app:javaPreCompileDebug' as it is up-to-date.
+Resolve mutations for :app:checkDebugAarMetadata (Thread[included builds,5,main]) started.
+:app:checkDebugAarMetadata (Thread[included builds,5,main]) started.
+
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':app:checkDebugAarMetadata' because:
+  Build cache is disabled
+Skipping task ':app:checkDebugAarMetadata' as it is up-to-date.
+Resolve mutations for :app:generateDebugResValues (Thread[included builds,5,main]) started.
+:app:generateDebugResValues (Thread[included builds,5,main]) started.
+
+> Task :app:generateDebugResValues UP-TO-DATE
+Caching disabled for task ':app:generateDebugResValues' because:
+  Build cache is disabled
+Skipping task ':app:generateDebugResValues' as it is up-to-date.
+Resolve mutations for :app:mapDebugSourceSetPaths (Thread[included builds,5,main]) started.
+:app:mapDebugSourceSetPaths (Thread[included builds,5,main]) started.
+
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+Caching disabled for task ':app:mapDebugSourceSetPaths' because:
+  Build cache is disabled
+Skipping task ':app:mapDebugSourceSetPaths' as it is up-to-date.
+Resolve mutations for :app:generateDebugResources (Thread[included builds,5,main]) started.
+:app:generateDebugResources (Thread[included builds,5,main]) started.
+
+> Task :app:generateDebugResources UP-TO-DATE
+Skipping task ':app:generateDebugResources' as it has no actions.
+Resolve mutations for :app:mergeDebugResources (Thread[included builds,5,main]) started.
+:app:mergeDebugResources (Thread[included builds,5,main]) started.
+
+> Task :app:mergeDebugResources UP-TO-DATE
+Caching disabled for task ':app:mergeDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:mergeDebugResources' as it is up-to-date.
+Resolve mutations for :app:packageDebugResources (Thread[included builds,5,main]) started.
+:app:packageDebugResources (Thread[included builds,5,main]) started.
+
+> Task :app:packageDebugResources UP-TO-DATE
+Caching disabled for task ':app:packageDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:packageDebugResources' as it is up-to-date.
+Resolve mutations for :app:parseDebugLocalResources (Thread[included builds,5,main]) started.
+:app:parseDebugLocalResources (Thread[included builds,5,main]) started.
+
+> Task :app:parseDebugLocalResources UP-TO-DATE
+Transforming android.jar with PlatformAttrTransform
+Transforming android.jar with PlatformAttrTransform
+Caching disabled for task ':app:parseDebugLocalResources' because:
+  Build cache is disabled
+Skipping task ':app:parseDebugLocalResources' as it is up-to-date.
+Resolve mutations for :app:createDebugCompatibleScreenManifests (Thread[included builds,5,main]) started.
+:app:createDebugCompatibleScreenManifests (Thread[included builds,5,main]) started.
+
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+Caching disabled for task ':app:createDebugCompatibleScreenManifests' because:
+  Build cache is disabled
+Skipping task ':app:createDebugCompatibleScreenManifests' as it is up-to-date.
+Resolve mutations for :app:extractDeepLinksDebug (Thread[included builds,5,main]) started.
+:app:extractDeepLinksDebug (Thread[included builds,5,main]) started.
+
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+Caching disabled for task ':app:extractDeepLinksDebug' because:
+  Build cache is disabled
+Skipping task ':app:extractDeepLinksDebug' as it is up-to-date.
+Resolve mutations for :app:processDebugMainManifest (Thread[included builds,5,main]) started.
+:app:processDebugMainManifest (Thread[included builds,5,main]) started.
+
+> Task :app:processDebugMainManifest UP-TO-DATE
+Caching disabled for task ':app:processDebugMainManifest' because:
+  Build cache is disabled
+Skipping task ':app:processDebugMainManifest' as it is up-to-date.
+Resolve mutations for :app:processDebugManifest (Thread[included builds,5,main]) started.
+:app:processDebugManifest (Thread[included builds,5,main]) started.
+
+> Task :app:processDebugManifest UP-TO-DATE
+Caching disabled for task ':app:processDebugManifest' because:
+  Build cache is disabled
+Skipping task ':app:processDebugManifest' as it is up-to-date.
+Resolve mutations for :app:processDebugManifestForPackage (Thread[included builds,5,main]) started.
+:app:processDebugManifestForPackage (Thread[included builds,5,main]) started.
+
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+Caching disabled for task ':app:processDebugManifestForPackage' because:
+  Build cache is disabled
+Skipping task ':app:processDebugManifestForPackage' as it is up-to-date.
+Resolve mutations for :app:processDebugResources (Thread[included builds,5,main]) started.
+:app:processDebugResources (Thread[included builds,5,main]) started.
+
+> Task :app:processDebugResources UP-TO-DATE
+Caching disabled for task ':app:processDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:processDebugResources' as it is up-to-date.
+Resolve mutations for :app:compileDebugJavaWithJavac (Thread[Execution worker,5,main]) started.
+:app:compileDebugJavaWithJavac (Thread[Execution worker,5,main]) started.
+
+> Task :app:compileDebugJavaWithJavac FAILED
+Caching disabled for task ':app:compileDebugJavaWithJavac' because:
+  Build cache is disabled
+Task ':app:compileDebugJavaWithJavac' is not up-to-date because:
+  Input property 'classpath' file /home/w/.gemini/antigravity/scratch/android-music-player/app/build/intermediates/compile_and_runtime_not_namespaced_r_class_jar/debug/R.jar has changed.
+  Input property 'stableSources' file /home/w/.gemini/antigravity/scratch/android-music-player/app/src/main/java/com/example/music/MainActivity.java has changed.
+  Input property 'stableSources' file /home/w/.gemini/antigravity/scratch/android-music-player/app/src/main/java/com/example/music/MusicService.java has changed.
+Created classpath snapshot for incremental compilation in 0.0 secs.
+file or directory '/home/w/.gemini/antigravity/scratch/android-music-player/app/src/debug/java', not found
+Compiling with toolchain '/usr/lib/jvm/java-17-openjdk-amd64'.
+file or directory '/home/w/.gemini/antigravity/scratch/android-music-player/app/src/debug/java', not found
+Compiling with JDK Java compiler API.
+/home/w/.gemini/antigravity/scratch/android-music-player/app/src/main/java/com/example/music/MainActivity.java:30: error: cannot find symbol
+    private ImageButton playBtn, pauseBtn, nextBtn, prevBtn, shuffleBtn, repeatBtn;
+            ^
+  symbol:   class ImageButton
+  location: class MainActivity
+/home/w/.gemini/antigravity/scratch/android-music-player/app/src/main/java/com/example/music/MainActivity.java:31: error: cannot find symbol
+    private SeekBar seekBar;
+            ^
+  symbol:   class SeekBar
+  location: class MainActivity
+/home/w/.gemini/antigravity/scratch/android-music-player/app/src/main/java/com/example/music/MainActivity.java:89: error: cannot find symbol
+        playBtn = (ImageButton) findViewById(R.id.play_btn);
+                   ^
+  symbol:   class ImageButton
+  location: class MainActivity
+/home/w/.gemini/antigravity/scratch/android-music-player/app/src/main/java/com/example/music/MainActivity.java:90: error: cannot find symbol
+        pauseBtn = (ImageButton) findViewById(R.id.pause_btn);
+                    ^
+  symbol:   class ImageButton
+  location: class MainActivity
+/home/w/.gemini/antigravity/scratch/android-music-player/app/src/main/java/com/example/music/MainActivity.java:91: error: cannot find symbol
+        nextBtn = (ImageButton) findViewById(R.id.next_btn);
+                   ^
+  symbol:   class ImageButton
+  location: class MainActivity
+/home/w/.gemini/antigravity/scratch/android-music-player/app/src/main/java/com/example/music/MainActivity.java:92: error: cannot find symbol
+        prevBtn = (ImageButton) findViewById(R.id.prev_btn);
+                   ^
+  symbol:   class ImageButton
+  location: class MainActivity
+/home/w/.gemini/antigravity/scratch/android-music-player/app/src/main/java/com/example/music/MainActivity.java:93: error: cannot find symbol
+        shuffleBtn = (ImageButton) findViewById(R.id.shuffle_btn);
+                      ^
+  symbol:   class ImageButton
+  location: class MainActivity
+/home/w/.gemini/antigravity/scratch/android-music-player/app/src/main/java/com/example/music/MainActivity.java:94: error: cannot find symbol
+        repeatBtn = (ImageButton) findViewById(R.id.repeat_btn);
+                     ^
+  symbol:   class ImageButton
+  location: class MainActivity
+/home/w/.gemini/antigravity/scratch/android-music-player/app/src/main/java/com/example/music/MainActivity.java:96: error: cannot find symbol
+        seekBar = (SeekBar) findViewById(R.id.seek_bar);
+                   ^
+  symbol:   class SeekBar
+  location: class MainActivity
+/home/w/.gemini/antigravity/scratch/android-music-player/app/src/main/java/com/example/music/MainActivity.java:235: error: package SeekBar does not exist
+        seekBar.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
+                                                      ^
+/home/w/.gemini/antigravity/scratch/android-music-player/app/src/main/java/com/example/music/MainActivity.java:237: error: cannot find symbol
+            public void onProgressChanged(SeekBar seekBar, int progress, boolean fromUser) {
+                                          ^
+  symbol: class SeekBar
+/home/w/.gemini/antigravity/scratch/android-music-player/app/src/main/java/com/example/music/MainActivity.java:244: error: cannot find symbol
+            public void onStartTrackingTouch(SeekBar seekBar) {}
+                                             ^
+  symbol: class SeekBar
+/home/w/.gemini/antigravity/scratch/android-music-player/app/src/main/java/com/example/music/MainActivity.java:247: error: cannot find symbol
+            public void onStopTrackingTouch(SeekBar seekBar) {
+                                            ^
+  symbol: class SeekBar
+/home/w/.gemini/antigravity/scratch/android-music-player/app/src/main/java/com/example/music/MainActivity.java:236: error: method does not override or implement a method from a supertype
+            @Override
+            ^
+/home/w/.gemini/antigravity/scratch/android-music-player/app/src/main/java/com/example/music/MainActivity.java:243: error: method does not override or implement a method from a supertype
+            @Override
+            ^
+/home/w/.gemini/antigravity/scratch/android-music-player/app/src/main/java/com/example/music/MainActivity.java:246: error: method does not override or implement a method from a supertype
+            @Override
+            ^
+Note: /home/w/.gemini/antigravity/scratch/android-music-player/app/src/main/java/com/example/music/MusicService.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+16 errors
+Incremental compilation of 3 classes completed in 0.3 secs.
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugJavaWithJavac'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --scan to get full insights.
+
+BUILD FAILED in 1s
+14 actionable tasks: 1 executed, 13 up-to-date
