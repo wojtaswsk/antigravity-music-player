@@ -209,8 +209,8 @@ public class MusicService extends Service {
                 }
                 
                 if (newIdx == -1) {
-                    playlist.add(new File(path));
-                    newIdx = playlist.size() - 1;
+                    playStandaloneFile(new File(path));
+                    return;
                 }
                 
                 if (isShuffle) generateShuffleOrder();
@@ -224,11 +224,18 @@ public class MusicService extends Service {
         }).start();
     }
 
+    private void playStandaloneFile(File file) {
+        currentIndex = -1;
+        playFileInternal(file);
+    }
+
     private void playTrack(int index) {
         if (index < 0 || index >= playlist.size()) return;
         currentIndex = index;
-        File file = playlist.get(currentIndex);
-        
+        playFileInternal(playlist.get(currentIndex));
+    }
+
+    private void playFileInternal(File file) {
         String streamUrl = "";
         try {
             streamUrl = "http://" + serverIP + ":9877/api/file?path=" + java.net.URLEncoder.encode(file.getAbsolutePath(), "UTF-8");
@@ -308,7 +315,9 @@ public class MusicService extends Service {
             shuffleIndex = (shuffleIndex + 1) % shuffleOrder.size();
             playTrack(shuffleOrder.get(shuffleIndex));
         } else {
-            int next = (currentIndex + 1) % playlist.size();
+            int current = Math.max(0, currentIndex);
+            if (currentIndex == -1) current = -1;
+            int next = (current + 1) % playlist.size();
             playTrack(next);
         }
     }
@@ -319,7 +328,9 @@ public class MusicService extends Service {
             shuffleIndex = (shuffleIndex - 1 + shuffleOrder.size()) % shuffleOrder.size();
             playTrack(shuffleOrder.get(shuffleIndex));
         } else {
-            int prev = (currentIndex - 1 + playlist.size()) % playlist.size();
+            int current = Math.max(0, currentIndex);
+            if (currentIndex == -1) current = 0;
+            int prev = (current - 1 + playlist.size()) % playlist.size();
             playTrack(prev);
         }
     }
