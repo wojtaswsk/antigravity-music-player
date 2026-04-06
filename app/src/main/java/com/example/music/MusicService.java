@@ -200,12 +200,17 @@ public class MusicService extends Service {
 
                 JSONArray array = new JSONArray(sb.toString());
                 playlist.clear();
-                int newIdx = 0;
+                int newIdx = -1;
                 for (int i = 0; i < array.length(); i++) {
                     JSONObject obj = array.getJSONObject(i);
                     String p = obj.getString("path");
                     playlist.add(new File(p));
                     if (p.equals(path)) newIdx = i;
+                }
+                
+                if (newIdx == -1) {
+                    playlist.add(new File(path));
+                    newIdx = playlist.size() - 1;
                 }
                 
                 if (isShuffle) generateShuffleOrder();
